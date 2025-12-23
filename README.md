@@ -1,102 +1,54 @@
-\# Crypto Price Prediction using LSTM
+# Crypto Price Prediction using LSTM
 
-
-
-This project predicts Bitcoin (BTC) prices using a Long Short-Term Memory (LSTM) neural network trained on historical cryptocurrency price data.
-
-
+This project predicts Bitcoin (BTC) closing prices using a Long Short-Term Memory (LSTM) neural network trained on historical cryptocurrency price data.
 
 ---
 
-
-
-\## Tech Stack
-
-\- Python
-
-\- LSTM (Keras / TensorFlow)
-
-\- Pandas, NumPy
-
-\- Matplotlib
-
-\- Scikit-learn
-
-
+## Overview
+Cryptocurrency prices follow time-dependent patterns and are highly volatile. This project applies an LSTM-based deep learning model to learn trends from past Bitcoin prices and generate future price predictions using time-series analysis.
 
 ---
 
-
-
-\## Project Highlights
-
-\- Time-series forecasting using LSTM
-
-\- MinMax scaling for data normalization
-
-\- 60-day sliding window sequence generation
-
-\- Model evaluation using RMSE
-
-\- Visualization of actual vs predicted prices
-
-
+## Tech Stack
+- Python  
+- LSTM (Keras / TensorFlow)  
+- Pandas, NumPy  
+- Matplotlib  
+- Scikit-learn  
 
 ---
 
-
-
-\## Dataset
-
-\- Historical Bitcoin price data (BTC-USD)
-
-\- Daily closing prices
-
-
+## Key Features
+- Historical BTC price data preprocessing  
+- MinMax scaling for normalization  
+- 60-day sliding window sequence generation  
+- LSTM-based time-series forecasting  
+- Model evaluation using RMSE  
+- Visualization of actual vs predicted prices  
 
 ---
 
-
-
-\## Results
-
-\- Model captures overall price trend
-
-\- Reasonable RMSE considering crypto volatility
-
-\- Visual comparison of predicted vs actual prices
-
-
+## Dataset
+- Bitcoin historical price data (BTC-USD)
+- Daily closing prices
 
 ---
 
-
-
-\## How to Run
-
-1\. Open `crypto\_price\_prediction.ipynb`
-
-2\. Run cells sequentially
-
-3\. View prediction plot and RMSE
-
-
+## Results
+The model captures the overall trend of Bitcoin prices and achieves a reasonable RMSE considering the high volatility of cryptocurrency markets.
 
 ---
 
-
-
-\## Disclaimer
-
-For educational purposes only. Not financial advice.
-
-
+## How to Run
+1. Open `crypto_price_prediction.ipynb`
+2. Run all cells sequentially
+3. View prediction plot and RMSE output
 
 ---
 
+## Disclaimer
+This project is for educational purposes only and should not be used as financial advice.
 
+---
 
-\*\*Author:\*\* Kunal Sharma
-
-
-
+**Author:** Kunal Sharma
